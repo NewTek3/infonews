@@ -1,0 +1,70 @@
+<!DOCTYPE html><html lang="ro"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InfoNews — Știri locale Teleorman, Olt, Giurgiu / Local news</title>
+<meta name="description" content="InfoNews gratuit: știri locale și naționale întâi, alerte trafic vreme avarii, anunțuri locale fără cont, bandă ULTIMA ORĂ, opțiuni afișare, trage în jos pentru Refresh, RO/EN.">
+<meta property="og:title" content="📣 InfoNews • Info24News"><meta property="og:description" content="Știri întâi, alerte și anunțuri locale gratuite. Teleorman • Olt • Giurgiu.">
+<style>*{box-sizing:border-box;margin:0}body{font-family:system-ui,Arial,sans-serif;background:#0b0b0f;color:#fff}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:linear-gradient(90deg,#e30613,#7a0006);position:sticky;top:0;z-index:9}
+.brand{font-weight:950;font-size:24px}.lang button{border:0;padding:9px 18px;border-radius:999px;font-weight:900;cursor:pointer;background:#26262e;color:#fff}
+.lang button.on{background:#ffd200;color:#000}.ticker{background:#ffd200;color:#000;font-weight:900;overflow:hidden;white-space:nowrap;padding:8px 0}
+.ticker span{display:inline-block;padding-left:100%;animation:tick 28s linear infinite}@keyframes tick{to{transform:translateX(-100%)}}
+.wrap{max-width:1050px;margin:auto;padding:28px 18px 70px;text-align:center}
+.badge{display:inline-block;background:#e30613;padding:7px 16px;border-radius:999px;font-weight:900}
+h1{font-size:clamp(2.6rem,8vw,5rem);font-weight:950;line-height:1.02;margin:18px 0}h1 em{color:#e30613;font-style:normal}
+.sub{color:#c9c9d1;font-size:1.2rem;line-height:1.6;max-width:800px;margin:auto}
+.btn{display:inline-block;margin:24px 6px;padding:17px 30px;border-radius:14px;background:linear-gradient(90deg,#e30613,#8f0008);color:#fff;font-weight:950;font-size:18px;text-decoration:none}
+.btn.alt{background:#26262e}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:34px 0;text-align:left}
+.card{background:#1a1a21;border:1px solid #333;border-top:5px solid #e30613;border-radius:16px;padding:20px}.card p{color:#c9c9d1;line-height:1.55;margin-top:8px}
+.note{color:#c9c9d1;line-height:1.6}.share{position:fixed;right:16px;bottom:16px;background:#e30613;color:#fff;border:0;border-radius:999px;padding:14px 20px;font-weight:950;cursor:pointer;box-shadow:0 8px 30px #000}
+footer{color:#c9c9d1;padding:30px;text-align:center}</style></head><body>
+<div class="top"><div class="brand">📣 InfoNews</div><div class="lang"><button id="bro" class="on" onclick="setLang('ro')">RO</button> <button id="ben" onclick="setLang('en')">EN</button></div></div>
+<div class="ticker"><span id="tick">🔴 ULTIMA ORĂ &nbsp;•&nbsp; Anunțuri locale gratuite Teleorman • Olt • Giurgiu &nbsp;•&nbsp; Alerte trafic, vreme și avarii &nbsp;•&nbsp; Știri RSS din mai multe surse &nbsp;•&nbsp; Pune anunț gratuit, fără cont</span></div>
+<div class="wrap"><span class="badge">v2 • <span data-ro="Gratuit • Fără cont" data-en="Free • No account">Gratuit • Fără cont</span></span>
+<h1 data-ro="Anunțuri de <em>lângă tine</em>" data-en="Ads <em>near you</em>">Anunțuri de <em>lângă tine</em></h1>
+<p class="sub" data-ro="Vânzări, joburi, servicii, pierdute-găsite, auto, imobiliare și animale pentru Teleorman, Olt și Giurgiu. Plus alerte locale, știri RSS și bandă derulantă ULTIMA ORĂ, ca la știri." data-en="For sale, jobs, services, lost &amp; found, cars, real estate and animals for Teleorman, Olt and Giurgiu. Plus local alerts, RSS news and a scrolling BREAKING ticker.">Vânzări, joburi, servicii, pierdute-găsite, auto, imobiliare și animale pentru Teleorman, Olt și Giurgiu. Plus alerte locale, știri RSS și bandă derulantă ULTIMA ORĂ, ca la știri.</p>
+<a class="btn" href="https://dirjolnzbvbnhqnchdxs.supabase.co/storage/v1/object/public/downloads/InfoNews-v5.apk" data-ro="⬇ Descarcă InfoNews v5" data-en="⬇ Download InfoNews v5">⬇ Descarcă InfoNews v5</a>
+<a class="btn alt" href="https://info24news.org/">📰 Info24News.org</a>
+<div class="grid">
+<div class="card"><h3>📣 <span data-ro="Anunțuri fără cont" data-en="Ads, no account">Anunțuri fără cont</span></h3><p data-ro="Pui anunțul, Adminul îl aprobă, apare pentru toți. Suni sau scrii pe WhatsApp direct din anunț." data-en="Post the ad, Admin approves it, everyone sees it. Call or WhatsApp straight from the ad.">Pui anunțul, Adminul îl aprobă, apare pentru toți. Suni sau scrii pe WhatsApp direct din anunț.</p></div>
+<div class="card"><h3>🚨 <span data-ro="Alerte locale" data-en="Local alerts">Alerte locale</span></h3><p data-ro="Trafic, vreme și avarii, cu Verificat / Neverificat și sursa scrisă." data-en="Traffic, weather and outages, marked Verified / Unverified with the source.">Trafic, vreme și avarii, cu Verificat / Neverificat și sursa scrisă.</p></div>
+<div class="card"><h3>📰 <span data-ro="Știri RSS" data-en="RSS news">Știri RSS</span></h3><p data-ro="Agregator de știri din mai multe surse; Adminul adaugă feed-uri RSS din panou." data-en="News aggregator from several sources; Admin adds RSS feeds in the panel.">Agregator de știri din mai multe surse; Adminul adaugă feed-uri RSS din panou.</p></div>
+<div class="card"><h3>📺 <span data-ro="Bandă ULTIMA ORĂ" data-en="BREAKING ticker">Bandă ULTIMA ORĂ</span></h3><p data-ro="Mesaje derulante sus, ca la Observator; Adminul le adaugă și le șterge din panou." data-en="Scrolling messages at the top, news-style; Admin adds and deletes them in the panel.">Mesaje derulante sus, ca la Observator; Adminul le adaugă și le șterge din panou.</p></div>
+</div>
+<p class="note" data-ro="Cinstit: statisticile de mai jos pornesc de la zero și sunt reale. Actualizările sunt opționale — Acceptă sau Refuză, aplicația veche merge în continuare." data-en="Honestly: the statistics below start from zero and are real. Updates are optional — Accept or Refuse, the old app keeps working.">Cinstit: statisticile de mai jos pornesc de la zero și sunt reale. Actualizările sunt opționale — Acceptă sau Refuză, aplicația veche merge în continuare.</p>
+<section style="margin-top:34px"><h3 data-ro="📊 Statistici reale" data-en="📊 Real statistics">📊 Statistici reale</h3>
+<!-- InfoStat v5 -->
+<div id="infostat-is-infoanunturi" data-style="mic" data-theme="inchis" style="text-align:center;margin:14px auto 4px"></div>
+<script>
+(function(){
+var c="is-infoanunturi",th="inchis",u="https://dirjolnzbvbnhqnchdxs.supabase.co",k="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImRpcmpvbG56YnZibmhxbmNoZHhzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTg0NjgzNDYsImV4cCI6MjExNDA0NDM0Nn0.tnrxrZYt6Eub969Po_13d8PxAXS1dKfXc7bbYM8d8Dc",s="mic";
+if(window["__infostat_"+c])return;window["__infostat_"+c]=1;
+var v="";try{v=localStorage.getItem("infostat-v")||"";if(!v){v=Math.random().toString(36).slice(2)+Date.now().toString(36);localStorage.setItem("infostat-v",v)}}catch(e){v="anon"}
+var H={apikey:k,Authorization:"Bearer "+k,"Content-Type":"application/json"};
+try{fetch(u+"/rest/v1/stats_sites",{method:"POST",keepalive:true,headers:Object.assign({Prefer:"resolution=ignore-duplicates,return=minimal"},H),body:JSON.stringify({code:c,name:"InfoNews",url:"https://newtek3.github.io/infonews/"})}).catch(function(){})}catch(e){}
+var geo={ip:"",country:"",country_code:"",region:"",city:""};
+function send(type,target){try{fetch(u+"/rest/v1/stats_hits",{method:"POST",keepalive:true,headers:Object.assign({Prefer:"return=minimal"},H),body:JSON.stringify({site_code:c,path:location.pathname,referrer:document.referrer,user_agent:navigator.userAgent,language:navigator.language,screen:screen.width+"x"+screen.height,visitor_id:v,ip:geo.ip,country:geo.country,country_code:geo.country_code,region:geo.region,city:geo.city,event_type:type,click_target:target||""})}).catch(function(){})}catch(e){}}
+function timeout(ms){return new Promise(function(_,rej){setTimeout(rej,ms)})}
+function geoFrom(j){if(j&&j.success&&j.ip){geo={ip:j.ip||"",country:j.country||"",country_code:j.country_code||"",region:j.region||"",city:j.city||""};try{sessionStorage.setItem("infostat-geo",JSON.stringify(geo))}catch(e){}return true}return false}
+var cached=null;try{cached=JSON.parse(sessionStorage.getItem("infostat-geo")||"null")}catch(e){}
+var geoReady;
+if(cached&&cached.ip){geo=cached;geoReady=Promise.resolve()}
+else{geoReady=Promise.race([fetch("https://ipwho.is/?fields=success,ip,country,country_code,region,city").then(function(r){return r.json()}),timeout(3000)]).then(function(j){if(!geoFrom(j))throw 0}).catch(function(){return Promise.race([fetch("https://ipapi.co/json/").then(function(r){return r.json()}),timeout(3000)]).then(function(j){if(j&&j.ip)geoFrom({success:true,ip:j.ip,country:j.country_name,country_code:j.country_code,region:j.region,city:j.city})}).catch(function(){})})}
+function count(since){var b={p_code:c};if(since)b.p_since=since;return fetch(u+"/rest/v1/rpc/stats_count_for",{method:"POST",headers:H,body:JSON.stringify(b)}).then(function(r){return r.json()}).then(function(n){return typeof n==="number"?n:0}).catch(function(){return 0})}
+var lastTotal=null,lastToday=null;
+function show(total,today){lastTotal=total;lastToday=today;var el=document.getElementById("infostat-"+c);if(!el||s==="invizibil")return;if(el.dataset){if(el.dataset.style)s=el.dataset.style;if(el.dataset.theme)th=el.dataset.theme}var en=(document.documentElement.lang||"ro").slice(0,2)==="en";var txt="\uD83D\uDCCA "+(en?"Visits: ":"Vizite: ")+total+" \u2022 "+(en?"today: ":"azi: ")+today;var bg,fg,bd;if(th==="deschis"){bg="#ffffff";fg="#141a45";bd="2px solid #7c3aed"}else if(th==="transparent"){bg="transparent";fg="inherit";bd="2px solid #7c3aed"}else{bg=s==="mare"?"linear-gradient(90deg,#7c3aed,#ec4899)":"#141a45";fg="#fff";bd="2px solid transparent"}if(s==="mare"){el.innerHTML='<a href="https://newtek3.github.io/infonews/" target="_blank" rel="noopener" style="display:inline-block;padding:12px 22px;border-radius:16px;background:'+bg+';color:'+fg+';border:'+bd+';font-family:system-ui,sans-serif;font-weight:800;text-decoration:none">'+txt+' \u2022 InfoStat</a>'}else if(s==="mic"){el.innerHTML='<a href="https://newtek3.github.io/infonews/" target="_blank" rel="noopener" style="display:inline-block;padding:5px 12px;border-radius:999px;background:'+bg+';color:'+fg+';border:'+bd+';font-family:system-ui,sans-serif;font-size:13px;font-weight:700;text-decoration:none">'+txt+'</a>'}else{el.innerHTML='<span style="font-family:system-ui,sans-serif;font-size:14px;color:'+(th==="deschis"?'#141a45':'inherit')+'">'+txt+'</span>'}}
+try{new MutationObserver(function(){if(lastTotal!==null)show(lastTotal,lastToday)}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]})}catch(e){}
+geoReady.then(function(){send("access","");var d=new Date();d.setHours(0,0,0,0);return Promise.all([count(null),count(d.toISOString())])}).then(function(a){if(a)show(a[0],a[1])}).catch(function(){});
+document.addEventListener("click",function(e){var el=e.target;try{var t=el.closest?el.closest("a,button,[role=button],input,select,textarea"):el;if(!t)t=el;var txt=((t.innerText||t.value||t.getAttribute&&t.getAttribute("aria-label")||"")+"").replace(/\s+/g," ").trim().slice(0,80);var href=t.href||"";var target=(txt||(t.tagName||"click").toLowerCase())+(href?" \u2192 "+href.slice(0,200):"");geoReady.then(function(){send("click",target.slice(0,300))})}catch(err){}},true);
+var lastPath=location.pathname;function nav(){if(location.pathname!==lastPath){lastPath=location.pathname;geoReady.then(function(){send("access","")})}}
+window.addEventListener("popstate",nav);["pushState","replaceState"].forEach(function(m){var orig=history[m];history[m]=function(){var r=orig.apply(this,arguments);setTimeout(nav,0);return r}});
+})();
+</script>
+<!-- /InfoStat -->
+</section></div>
+<footer>InfoNews • Info24News ❤️<br><a style="color:#ffd200" href="https://newtek3.github.io/info24news/">Toate aplicațiile / All apps</a> · <a style="color:#ffd200" href="https://newtek3.github.io/parteneri/">Parteneri / Partners</a></footer>
+<button class="share" onclick="sharePage()">🔗 Share / Distribuie</button>
+<script>
+function setLang(l){document.documentElement.lang=l;document.getElementById('bro').className=l=='ro'?'on':'';document.getElementById('ben').className=l=='en'?'on':'';
+document.querySelectorAll('[data-ro]').forEach(function(e){e.innerHTML=e.dataset[l]});}
+function sharePage(){var u=location.href.split('#')[0],t='📣 InfoNews — știri locale, alerte și anunțuri gratuite Teleorman, Olt, Giurgiu '+u;
+if(navigator.share)navigator.share({title:'InfoNews',text:t,url:u});else if(navigator.clipboard){navigator.clipboard.writeText(t);alert('Link copiat! ✅');}}
+</script></body></html>
